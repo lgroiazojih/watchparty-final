@@ -1,0 +1,8 @@
+node_modules/
+.next/
+client/out/
+data/*.db
+data/avatars/*
+!data/avatars/.gitkeep
+.env
+.env.local
